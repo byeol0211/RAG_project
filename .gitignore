@@ -1,0 +1,21 @@
+# 가상환경
+venv/
+__pycache__/
+*.pyc
+
+# 원본 자료 및 생성 인덱스
+/data/
+index*/
+notes.json
+*.bytes
+*.faiss
+*.pkl
+
+# 환경변수 — 절대 커밋 금지 ★
+.env
+.env.*
+!.env.example
+
+# 에디터
+.vscode/
+.idea/
